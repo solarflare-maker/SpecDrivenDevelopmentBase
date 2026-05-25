@@ -52,6 +52,8 @@ def list_reports(
         limit=limit,
     )
 @app.get("/summary")
-def get_summary() -> dict[str, str | int]:
-    """Return a high-level summary of the reports dataset."""
-    return {"total_reports": 120, "status": "all clear"}
+def get_summary() -> dict[str, int | str]:
+    return {
+        "total_reports": 120,
+        "status": "all clear"
+    }
