@@ -1,0 +1,4 @@
+- [ ] Open `app/main.py`.
+- [ ] Add the `@app.get("/summary")` route handler at the bottom of the file.
+- [ ] Ensure the function includes type hinting for the return dictionary.
+- [ ] Verify the endpoint returns the exact keys `total_reports` and `status`.
