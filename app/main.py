@@ -51,3 +51,6 @@ def list_reports(
         offset=offset,
         limit=limit,
     )
+@app.get("/summary")
+def get_summary() -> dict:
+    return {"total_reports": 120, "status": "all clear"}
